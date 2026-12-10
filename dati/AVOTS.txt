@@ -1,0 +1,14 @@
+Datu kopa: Palmer Penguins (neapstrādātā versija penguins_raw.csv)
+
+Saite uz failu:
+https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins_raw.csv
+
+Projekta lapa:
+https://github.com/allisonhorst/palmerpenguins
+
+Lejupielādes datums: 2026-12-10
+
+Licence: CC0 1.0 (publiskais domēns)
+
+Datu autori: Dr. Kristen Gorman un Palmer Station Antarctica LTER (Long Term Ecological Research), dati savākti 2007.-2009. gadā.
+Atsauce: Gorman KB, Williams TD, Fraser WR (2014). Ecological Sexual Dimorphism and Environmental Variability within a Community of Antarctic Penguins (Genus Pygoscelis). PLoS ONE 9(3): e90081.
